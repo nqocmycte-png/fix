@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "cart3r_client",
+  "version": "${version}",
+  "name": "CART3R Client",
+  "description": "Client-side utility mod with a schematic placement assistant.",
+  "authors": ["CART3R"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.cart3r.client.Cart3rClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
